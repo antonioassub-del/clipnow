@@ -23,13 +23,22 @@
 - **Fast or exact cut** — fast (no re-encoding) or exact to the second.
 - **Clip history** — reopen, find the folder or download again in one click.
 - **Opens from the website and the extension** — click *Download clip* and the app opens with everything filled in.
-- **English or Portuguese** — follows your system language.
+- **Video preview** — see the thumbnail and title as soon as you paste the link.
+- **Clip queue** — line up several clips and download them in one go.
+- **Dark mode** — switch with one click (follows Windows on first launch).
 
 <p align="center"><img src="docs/formatos.png" width="900" alt="Formats: original, 9:16 blurred, 9:16 crop, with ending"></p>
 
 ## ClipNow Pro — US$ 1 / month
 
-The free app adds a short **"Clipped with ClipNow"** ending to your clips. **Pro removes it** — unlimited clean clips during the month, from thousands of sites, in every format.
+| | Free | Pro |
+|---|---|---|
+| "Clipped with ClipNow" ending | always | optional (remove it) |
+| Reels / TikTok / Shorts (9:16) | 720p | **Full HD 1080p** |
+| Clip queue | up to 3 at a time | **up to 15 at once** |
+| Your brand (logo / @ on the video) | — | ✓ |
+
+Unlimited clean clips during the month, from thousands of sites.
 
 👉 **[Subscribe on Ko-fi](https://ko-fi.com/tonassub/tiers)** (card or PayPal). You'll get your activation key by email — paste it in the app under **Activate Pro**.
 
@@ -70,7 +79,7 @@ ClipNow is free. If it helps you, consider supporting it:
 - Em **português ou inglês**, conforme o idioma do sistema.
 
 ### ClipNow Pro — US$ 1/mês
-O app grátis coloca uma pequena tela **"Clipped with ClipNow"** no final. O **Pro remove** — clipes ilimitados e limpos durante o mês.
+O **Pro** tira a tela "Clipped with ClipNow" do final, libera Shorts/Reels em **Full HD 1080p** (grátis: 720p), **fila de até 15 clipes** (grátis: 3) e **sua logo** no vídeo.
 👉 **[Assine no Ko-fi](https://ko-fi.com/tonassub/tiers)** (cartão ou PayPal). A chave de ativação chega por e-mail; cole no app em **Ativar Pro**.
 
 ### Instalar
