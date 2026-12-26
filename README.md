@@ -42,6 +42,10 @@ Unlimited clean clips during the month, from thousands of sites.
 
 👉 **[Subscribe on Ko-fi](https://ko-fi.com/tonassub/tiers)** (card or PayPal). You'll get your activation key by email — paste it in the app under **Activate Pro**.
 
+## Connect your AI assistant (MCP)
+
+Let Claude or another AI assistant add clips to the app for you. See [how to install the connector](mcp/README.md).
+
 ## Install
 
 **Windows** — download `ClipNow.exe` and open it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
