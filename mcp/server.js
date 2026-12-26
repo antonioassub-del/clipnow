@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// Copyright (c) 2026 Antonio Assub. All rights reserved. See LICENSE.md in https://github.com/antonioassub-del/clipnow
 // ClipNowTool MCP server. Lets an AI assistant add clips to the ClipNowTool app that runs on this computer.
 // No dependencies. It only talks to the app at 127.0.0.1 and never opens a port of its own.
 "use strict";
@@ -6,7 +7,7 @@ const http = require("http");
 const { spawn } = require("child_process");
 const readline = require("readline");
 
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const PORT = 47811;
 const QUALITIES = ["best", "1080", "720", "480", "mp3"];
 const FORMATS = { original: "orig", vertical_blur: "vblur", vertical_crop: "vcrop", square: "square" };

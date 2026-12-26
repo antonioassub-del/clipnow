@@ -1,99 +1,78 @@
-<p align="center">
-  <img src="docs/assinatura.png" width="520" alt="ClipNow">
-</p>
+<p align="center"><a href="https://clipnowtool.com"><img src="docs/banner.jpg" width="820" alt="ClipNowTool"></a></p>
 
-<h1 align="center">✂ ClipNow</h1>
-<p align="center"><b>Download just the part that matters.</b><br>Pick a start and an end — get only that clip, ready to post.</p>
+<h3 align="center">Turn the best part of a long video into a clip that is ready to post.</h3>
+<p align="center">Mark the start and the end. ClipNowTool saves only that part, makes it vertical and adds subtitles.</p>
 
 <p align="center">
-  <a href="../../releases/latest/download/ClipNow.exe"><b>⬇ Windows</b></a> ·
-  <a href="../../releases/latest/download/ClipNow-linux"><b>⬇ Linux</b></a> ·
-  <a href="../../releases/latest/download/ClipNow-extensao-chrome.zip"><b>⬇ Chrome extension</b></a> ·
-  <a href="https://clipnowtool.com">clipnowtool.com</a>
+  <a href="https://github.com/antonioassub-del/clipnow/releases/latest/download/ClipNowTool.exe"><b>⬇ Windows</b></a> ·
+  <a href="https://github.com/antonioassub-del/clipnow/releases/latest/download/ClipNowTool-linux"><b>⬇ Linux</b></a> ·
+  <a href="https://github.com/antonioassub-del/clipnow/releases/latest/download/ClipNowTool-extensao-chrome.zip"><b>⬇ Chrome extension</b></a> ·
+  <a href="https://clipnowtool.com/en/"><b>clipnowtool.com</b></a>
 </p>
 
-<p align="center"><img src="docs/app-en.png" width="560" alt="ClipNow app"></p>
+<p align="center"><img src="docs/app.png" width="600" alt="ClipNowTool with a video open, the clip marked from 0:04 to 0:37 and the vertical format selected"></p>
 
-## What it does
+## Why people use it
 
-- **Download only the clip** — set start and end (e.g. `5:00` → `8:00`), no need to download the whole video.
-- **Thousands of sites** — YouTube, TikTok, Instagram, X, Twitch, Vimeo and many more.
-- **Quality** — best available, 1080p, 720p, 480p or **audio only (MP3)**.
-- **Phone format 9:16** — ready for **Reels, TikTok and Shorts**, with blurred background or center crop.
-- **Fast or exact cut** — fast (no re-encoding) or exact to the second.
-- **Clip history** — reopen, find the folder or download again in one click.
-- **Opens from the website and the extension** — click *Download clip* and the app opens with everything filled in.
-- **Video preview** — see the thumbnail and title as soon as you paste the link.
-- **Clip queue** — line up several clips and download them in one go.
-- **Dark mode** — switch with one click (follows Windows on first launch).
+- **You save only the part you want.** A 40-second moment does not need a 3-hour file.
+- **It works with your own recordings.** Open a gameplay or a podcast from your PC and cut it without uploading anything.
+- **It comes out ready to post.** Vertical 9:16 or square 1:1, with a blurred background or a center crop.
+- **Automatic subtitles.** Available when the online video has captions. You can review the text before saving.
+- **Several clips at once.** Line them up in a queue, or join separate moments into one video.
+- **Your AI assistant can use it.** Ask Claude for a clip and the app does the work. [See how to connect it](mcp/README.md).
 
-<p align="center"><img src="docs/formatos.png" width="900" alt="Formats: original, 9:16 blurred, 9:16 crop, with ending"></p>
+## Free and Pro
 
-## ClipNow Pro — US$ 1 / month
-
-| | Free | Pro |
+| | Free | Pro, US$ 1 a month |
 |---|---|---|
-| "Clipped with ClipNow" ending | always | optional (remove it) |
-| Reels / TikTok / Shorts (9:16) | 720p | **Full HD 1080p** |
-| Clip queue | up to 3 at a time | **up to 15 at once** |
-| Your brand (logo / @ on the video) | — | ✓ |
+| Clips | **unlimited** | **unlimited** |
+| Vertical and square video | 720p | **1080p** |
+| Automatic subtitles | included, with a daily limit | **unlimited, with your own style** |
+| Queue | 5 clips | **30 clips** |
+| "Clipped with ClipNowTool" ending | always | **optional** |
+| Your logo on the video | no | **yes** |
 
-Unlimited clean clips during the month, from thousands of sites.
-
-👉 **[Subscribe on Ko-fi](https://ko-fi.com/tonassub/tiers)** (card or PayPal). You'll get your activation key by email — paste it in the app under **Activate Pro**.
-
-## Connect your AI assistant (MCP)
-
-Let Claude or another AI assistant add clips to the app for you. See [how to install the connector](mcp/README.md).
+**[Get Pro on Ko-fi](https://ko-fi.com/tonassub/tiers)**, then open **Activate Pro** in the app.
 
 ## Install
 
-**Windows** — download `ClipNow.exe` and open it. If Windows shows *"Windows protected your PC"*, click **More info → Run anyway**.
+**Windows:** download `ClipNowTool.exe` and open it. If Windows shows "Windows protected your PC", check that the file came from this page, then click **More info → Run anyway**. The app does not have a paid digital signature yet.
 
-**Linux**
-```bash
-chmod +x ClipNow-linux && ./ClipNow-linux
-```
+**Linux:** `chmod +x ClipNowTool-linux && ./ClipNowTool-linux`
 
-**Chrome extension** (adds a ✂ ClipNow button on YouTube)
-1. Download and unzip `ClipNow-extensao-chrome.zip`.
-2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and pick the unzipped folder.
+**Chrome extension:** unzip the file, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder.
 
-On first use the app downloads the free, open-source tools [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org) from their official sources.
+On first use, the app downloads [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org) from their official pages.
 
-## Support ♥
+## Follow and support
 
-ClipNow is free. If it helps you, consider supporting it:
-**[Ko-fi](https://ko-fi.com/tonassub)** · **[PayPal](https://www.paypal.com/donate/?business=antonio.assub%40gmail.com&currency_code=USD)**
+See real clips on [YouTube](https://www.youtube.com/@clipnowtool), [TikTok](https://www.tiktok.com/@clipnowtool), [Instagram](https://www.instagram.com/clipnowtool/) and [X](https://x.com/ClipNowTool).
 
----
+Found a problem or have an idea? [Open an issue](https://github.com/antonioassub-del/clipnow/issues). A star ⭐ helps other people find the project. You can also [support it on Ko-fi](https://ko-fi.com/tonassub).
 
 <details>
-<summary><b>🇧🇷 Português</b></summary>
+<summary><b>🇧🇷 Em português</b></summary>
 
-### O que o ClipNow faz
-- **Baixa só o trecho** que você escolher (ex.: `5:00` até `8:00`), sem baixar o vídeo inteiro.
-- **Milhares de sites**: YouTube, TikTok, Instagram, X, Twitch, Vimeo e muitos outros.
-- **Qualidade**: melhor disponível, 1080p, 720p, 480p ou **só o áudio (MP3)**.
-- **Formato celular 9:16** pronto pra **Reels, TikTok e Shorts** (fundo desfocado ou corte no centro).
-- **Corte rápido** (sem recodificar) ou **exato no segundo**.
-- **Histórico de clipes**: abrir, achar a pasta ou baixar de novo.
-- Abre direto pelo **site** e pela **extensão**, com tudo preenchido.
-- Em **português ou inglês**, conforme o idioma do sistema.
+### O melhor pedaço do vídeo, pronto para postar
+Marque o começo e o fim. O ClipNowTool salva só essa parte, deixa na vertical e coloca legenda.
 
-### ClipNow Pro — US$ 1/mês
-O **Pro** tira a tela "Clipped with ClipNow" do final, libera Shorts/Reels em **Full HD 1080p** (grátis: 720p), **fila de até 15 clipes** (grátis: 3) e **sua logo** no vídeo.
-👉 **[Assine no Ko-fi](https://ko-fi.com/tonassub/tiers)** (cartão ou PayPal). A chave de ativação chega por e-mail; cole no app em **Ativar Pro**.
+- **Salve só o que interessa**, sem guardar o vídeo inteiro.
+- **Abra gravações do seu PC** e corte sem enviar nada para a internet.
+- **Vertical 9:16 ou quadrado 1:1**, com fundo desfocado ou corte no centro.
+- **Legenda automática** quando o vídeo online tem legenda. Dá para revisar o texto antes de salvar.
+- **Fila de clipes** e junção de vários momentos em um vídeo só.
 
-### Instalar
-- **Windows:** baixe `ClipNow.exe` e abra. Se aparecer "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
-- **Linux:** `chmod +x ClipNow-linux && ./ClipNow-linux`
-- **Extensão do Chrome:** descompacte o `.zip`, abra `chrome://extensions`, ative o **Modo do desenvolvedor** e clique em **Carregar sem compactação**.
+**Grátis:** cortes ilimitados, vertical em 720p, legenda automática com limite por dia, fila de 5 e o final "Clipped with ClipNowTool".
+**Pro, US$ 1 por mês:** 1080p, legendas ilimitadas com o seu estilo, fila de 30, sua logo e final opcional. **[Assine no Ko-fi](https://ko-fi.com/tonassub/tiers)** e abra **Ativar Pro** no app.
 
-### Apoie ♥
-**[Ko-fi](https://ko-fi.com/tonassub)** · **[PayPal](https://www.paypal.com/donate/?business=antonio.assub%40gmail.com&currency_code=USD)**
+**Windows:** baixe `ClipNowTool.exe` e abra. Se aparecer "O Windows protegeu o computador", confira se o arquivo veio desta página e clique em **Mais informações → Executar assim mesmo**.
+
+O ClipNowTool é um programa proprietário. Você pode usar de graça, mas não pode copiar, clonar nem redistribuir. [Leia a licença](LICENSE.md).
 
 </details>
 
-<sub>Use ClipNow only with videos you have the right to download. ClipNow is not affiliated with YouTube or Google.</sub>
+---
+
+**© 2026 Antonio Assub. All rights reserved.** ClipNowTool is proprietary software, not open source. You can use it for free, but you may not clone, resell or redistribute it. [Read the license](LICENSE.md).
+
+<sub>Use ClipNowTool only with videos that you own or have permission to use. ClipNowTool is not affiliated with YouTube, Google, TikTok, Instagram or X.</sub>

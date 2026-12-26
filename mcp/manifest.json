@@ -2,21 +2,50 @@
   "manifest_version": "0.2",
   "name": "clipnowtool",
   "display_name": "ClipNowTool",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Let your AI assistant cut parts of online videos with the ClipNowTool app on your computer.",
-  "author": { "name": "ClipNowTool", "url": "https://clipnowtool.com" },
+  "author": {
+    "name": "ClipNowTool",
+    "url": "https://clipnowtool.com"
+  },
   "homepage": "https://clipnowtool.com",
   "icon": "icon.png",
   "server": {
     "type": "node",
     "entry_point": "server.js",
-    "mcp_config": { "command": "node", "args": ["${__dirname}/server.js"] }
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server.js"
+      ]
+    }
   },
   "tools": [
-    { "name": "open_app", "description": "Open ClipNowTool" },
-    { "name": "app_status", "description": "See the queue, progress and last clips" },
-    { "name": "add_clips", "description": "Add parts of videos to the queue" },
-    { "name": "wait_for_clips", "description": "Wait until the clips are ready" }
+    {
+      "name": "open_app",
+      "description": "Open ClipNowTool"
+    },
+    {
+      "name": "app_status",
+      "description": "See the queue, progress and last clips"
+    },
+    {
+      "name": "add_clips",
+      "description": "Add parts of videos to the queue"
+    },
+    {
+      "name": "wait_for_clips",
+      "description": "Wait until the clips are ready"
+    }
   ],
-  "compatibility": { "platforms": ["win32", "linux"], "runtimes": { "node": ">=18" } }
+  "compatibility": {
+    "platforms": [
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18"
+    }
+  },
+  "license": "Proprietary"
 }

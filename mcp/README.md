@@ -43,3 +43,5 @@ claude mcp add clipnowtool -- node /path/to/server.js
 - The limits are the same as in the app: 5 clips in the queue on the free plan, 30 on Pro.
 - The connector has no dependencies, asks for no password or key, and only talks to the app on your own computer.
 - Only use videos that you own or have permission to use, and follow the rules of each site.
+
+© 2026 Antonio Assub. All rights reserved. [License](https://github.com/antonioassub-del/clipnow/blob/main/LICENSE.md)
